@@ -14,7 +14,7 @@
 | `updated_at`  | datetime | not null |
 | `zip`  | integer | not null |
 
-- has many `reviews`
+- has_many `reviews`
 
 ## reviews
 | Column Name  | Data Type | Details |
