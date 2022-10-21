@@ -13,6 +13,7 @@
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
 | `zip`  | integer | not null |
+
 - has many `reviews`
 
 ## reviews
@@ -24,7 +25,8 @@
 | `id`  | string  | primary key |
 | `created_at`  | datetime | not null |
 | `updated_at`  | datetime | not null |
--belongs_to user
+
+- belongs_to user
 
 ## businesses
 | Column Name  | Data Type | Details |
